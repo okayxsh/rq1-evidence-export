@@ -1,0 +1,4 @@
+sha256  original  extras/ollama-journal-since-2026-12-14.txt
+e90aad193e1ace1c093343ed7c3408f13b422776f263c78b02a629278dab4331  original
+sha256  gzip  ollama-journal-since-2026-12-14.txt.gz
+a17a10bcf5958b96e7e1a114632e132778e82635411a83421135c8c907da60ac  gzip
